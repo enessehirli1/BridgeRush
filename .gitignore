@@ -1,0 +1,48 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Third-party assets (not redistributed, see README)
+/Assets/Miximo/
+/Assets/Miximo.meta
+/Assets/LowPolyBarriersPackFree/
+/Assets/LowPolyBarriersPackFree.meta
+/Assets/GVOZDY/
+/Assets/GVOZDY.meta
+/Assets/Sinister_Heart/
+/Assets/Sinister_Heart.meta
+/Assets/TerrainSampleAssets/
+/Assets/TerrainSampleAssets.meta
+/Assets/SFX/
+/Assets/SFX.meta
+/Assets/Fonts/
+/Assets/Fonts.meta
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
